@@ -1,7 +1,9 @@
-# 🔐 Secret File Encryption & Decryption Tool
+## 🔐 File Encryption & Decryption Tool (Python)
+📌 Overview
 
-A beginner-friendly Python project that demonstrates how to securely encrypt and decrypt text files using a secret key. This tool uses symmetric encryption to protect file contents and restore them only with the correct key.
+The File Encryption & Decryption Tool is a Python-based cybersecurity project that enables secure protection of sensitive files using symmetric key cryptography. This tool allows users to encrypt files to prevent unauthorized access and decrypt them back when needed using the same secret key.
 
+The project demonstrates practical implementation of cryptographic techniques used in cybersecurity for data protection, secure storage, and privacy.
 ---
 
 ## 📌 Project Overview
@@ -26,6 +28,22 @@ It is ideal for students and beginners learning about cybersecurity, cryptograph
 
 ---
 
+## 🔑 Encryption Method
+
+This project uses symmetric key cryptography, where the same secret key is used for both encryption and decryption.
+
+Algorithm Used:
+
+* Fernet (from Python cryptography library)
+
+* Fernet guarantees that:
+
+* Data cannot be manipulated or read without the key
+
+* Encryption is secure and authenticated
+
+---
+
 ## 🛠️ Technologies Used
 
 * Python 3
@@ -37,15 +55,14 @@ It is ideal for students and beginners learning about cybersecurity, cryptograph
 ## 📁 Project Structure
 
 ```
-secret-file-tool/
+File-Encryption-Project/
 │
-├── encrypt.py            # Script to encrypt files
-├── decrypt.py            # Script to decrypt files
-├── secret.key            # Generated encryption key
-├── secret.txt            # Original file
-├── encrypted_secret.txt  # Encrypted output
-├── decrypted_secret.txt  # Decrypted output
-└── README.md             # Project documentation
+├── file_encryption_tool.py    # Main program
+├── secret.key                 # Encryption key
+├── secret.txt                 # Original file
+├── secret.txt.enc             # Encrypted file
+├── decrypted_secret.txt       # Decrypted output
+
 ```
 
 ---
@@ -63,35 +80,29 @@ pip install cryptography
 
 ---
 
-## ▶️ Usage
+## ▶️ Usage Guide
 
 ### 🔐 Encrypt a File
 
-Run:
+* Run the program
 
-```
-python encrypt.py
-```
+* Select option 1 — Encrypt File
 
-Output:
+* Enter file name
 
-* Generates `secret.key` (if not already created)
-* Creates `encrypted_secret.txt`
+* Encrypted file will be created with .enc extension
 
 ---
 
 ### 🔓 Decrypt a File
 
-Run:
+* Run the program
 
-```
-python decrypt.py
-```
+* Select option 2 — Decrypt File
 
-Output:
+* Enter encrypted file name
 
-* Creates `decrypted_secret.txt` containing the original text
-
+* Original file will be restored
 ---
 
 ## ⚠️ Important Notes
